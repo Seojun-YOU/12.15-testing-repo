@@ -1,0 +1,9 @@
+# API Key
+.env
+
+# 가상환경
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
